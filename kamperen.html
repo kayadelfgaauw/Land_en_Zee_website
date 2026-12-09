@@ -13,6 +13,8 @@
         })(window, document, 'script', 'dataLayer', 'GTM-N6G9HF63');</script>
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
+    <link rel="preload" href="fonts/Gabriola.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/SunflareRegular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luxe Kamperen in Zeeland bij de Brouwersdam | Resort Land & Zee</title>
 
@@ -34,7 +36,7 @@
     <meta property="og:url" content="https://landenzee.nl/kamperen">
     <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+    <link rel="stylesheet" href="css/vendor/lenis-1.1.18.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/accessibility.css">
     <script src="js/dialogs.js" defer></script>
@@ -612,11 +614,11 @@
         </div>
     </footer>
 
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="js/main.js"></script>
-    <script async src="https://webchat.runnr.ai/chat/chat-widget.js" type="application/javascript" data-widget="chat"
+    <script src="js/vendor/lenis-1.1.18.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script fetchpriority="low" src="https://webchat.runnr.ai/chat/chat-widget.js" type="application/javascript" data-widget="chat"
         data-title="Chat met Resort Land & Zee" data-btn-title="Chat via de site" data-primary-color="#0e2d56"
-        crossorigin="anonymous">
+        crossorigin="anonymous" async>
         </script>
 </body>
 

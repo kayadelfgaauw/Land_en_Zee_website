@@ -72,7 +72,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     // Only initialize Lenis if the library is loaded
-    if (typeof Lenis !== 'undefined' && !reducedMotion.matches) {
+    if (typeof Lenis !== 'undefined' && !reducedMotion.matches
+        && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
         lenis = new Lenis({
             duration: 1.2,                    // Scroll duration (higher = slower)
             easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // Easing curve
@@ -101,28 +102,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.addEventListener('site-dialog-open', () => { if (lenis) lenis.stop(); });
     document.addEventListener('site-dialog-close', () => { if (lenis) lenis.start(); });
-
-    // A moving background can be stopped without relying on a third-party player API.
-    document.querySelectorAll('.hero-video-wrapper iframe[data-video-src]').forEach((frame, index) => {
-        const hero = frame.closest('section');
-        const language = document.documentElement.lang;
-        const labels = language === 'de' ? ['Video starten', 'Video stoppen']
-            : language === 'en' ? ['Start video', 'Stop video'] : ['Video starten', 'Video stoppen'];
-        const control = document.createElement('button');
-        control.type = 'button';
-        control.className = 'hero-video-control';
-        frame.id = frame.id || 'hero-video-' + index;
-        control.setAttribute('aria-controls', frame.id);
-        function setPlaying(playing) {
-            frame.hidden = !playing;
-            frame.src = playing ? frame.dataset.videoSrc : 'about:blank';
-            control.textContent = labels[playing ? 1 : 0];
-        }
-        control.addEventListener('click', () => setPlaying(frame.hidden));
-        reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) setPlaying(false); });
-        hero.appendChild(control);
-        setPlaying(!reducedMotion.matches);
-    });
 
     // Header Scroll Effect
     // Header Scroll Effect - Optimized with IntersectionObserver

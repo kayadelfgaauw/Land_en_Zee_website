@@ -5397,6 +5397,39 @@
         }
       ]
     },
+    "images/Resort land en zee - april 2026-70.webp": {
+      "source_sha256": "22d67cc8a54e0ebeff24c18c80310dbd4af2bfb4dad1772129c6129891661dee",
+      "source_bytes": 227480,
+      "source_width": 1900,
+      "source_height": 1257,
+      "logo": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 318,
+          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-480.webp",
+          "bytes": 34544
+        },
+        {
+          "width": 960,
+          "height": 635,
+          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-960.webp",
+          "bytes": 90060
+        },
+        {
+          "width": 1440,
+          "height": 953,
+          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-1440.webp",
+          "bytes": 159028
+        },
+        {
+          "width": 1900,
+          "height": 1257,
+          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-1900.webp",
+          "bytes": 227480
+        }
+      ]
+    },
     "images/Buiten fotos/Resort Land & Zee - november 2025-131.webp": {
       "source_sha256": "7af528f0e2a62fc321beae59d068cfd98da7d310466f13d74794a71c40bf4a83",
       "source_bytes": 412336,
@@ -6120,39 +6153,6 @@
           "height": 1267,
           "file": "images/responsive/resort-land-zee-november-2025-149-51315e-064a1b71-1900.webp",
           "bytes": 206044
-        }
-      ]
-    },
-    "images/Resort land en zee - april 2026-70.webp": {
-      "source_sha256": "22d67cc8a54e0ebeff24c18c80310dbd4af2bfb4dad1772129c6129891661dee",
-      "source_bytes": 227480,
-      "source_width": 1900,
-      "source_height": 1257,
-      "logo": false,
-      "variants": [
-        {
-          "width": 480,
-          "height": 318,
-          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-480.webp",
-          "bytes": 34544
-        },
-        {
-          "width": 960,
-          "height": 635,
-          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-960.webp",
-          "bytes": 90060
-        },
-        {
-          "width": 1440,
-          "height": 953,
-          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-1440.webp",
-          "bytes": 159028
-        },
-        {
-          "width": 1900,
-          "height": 1257,
-          "file": "images/responsive/resort-land-en-zee-april-2026-70-7e225f-22d67cc8-1900.webp",
-          "bytes": 227480
         }
       ]
     },

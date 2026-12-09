@@ -13,6 +13,8 @@
         })(window, document, 'script', 'dataLayer', 'GTM-N6G9HF63');</script>
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
+    <link rel="preload" href="../fonts/Gabriola.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="../fonts/SunflareRegular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Entdecken Sie Resort Land & Zee in Zeeland. Luxurioeser Aufenthalt an der Kueste Zeelands, wo Natur und Komfort aufeinandertreffen. Buchen Sie jetzt Ihren Aufenthalt!">
@@ -33,7 +35,7 @@
     <link rel="stylesheet" href="../css/accessibility.css">
     <script src="../js/dialogs.js" defer></script>
     <!-- Lenis Smooth Scroll -->
-    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+    <link rel="stylesheet" href="../css/vendor/lenis-1.1.18.css">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -438,7 +440,7 @@
             <div class="container split-container">
                 <!-- Left Column: Video -->
                 <div class="split-media reveal-on-scroll">
-                    <div style="position:relative;padding-top:133.33%;"><iframe title="Video von Resort Land & Zee"
+                    <div style="position:relative;padding-top:133.33%;"><img class="media-video-poster" src="../images/responsive/ingang-rlnz-8e23ee-76b21693-960.webp" alt="" width="960" height="640" loading="lazy" decoding="async" data-image-original="../images/Ingang_RLNZ.webp" srcset="../images/responsive/ingang-rlnz-8e23ee-76b21693-480.webp 480w, ../images/responsive/ingang-rlnz-8e23ee-76b21693-960.webp 960w, ../images/responsive/ingang-rlnz-8e23ee-76b21693-1440.webp 1440w, ../images/responsive/ingang-rlnz-8e23ee-76b21693-1900.webp 1900w" sizes="(max-width: 768px) 90vw, 90vw"><iframe title="Video von Resort Land & Zee"
                             tabindex="-1" aria-hidden="true" hidden data-video-src="https://iframe.mediadelivery.net/embed/608846/36489561-8dd5-49cc-993a-2f6e0b1e81ac?autoplay=true&loop=true&muted=true&preload=true&responsive=true"
                             loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;"
                             allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;"
@@ -661,11 +663,12 @@
     </footer>
 
     <!-- Lenis Smooth Scroll -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="../js/main.js"></script>
-    <script async src="https://webchat.runnr.ai/chat/chat-widget.js" type="application/javascript" data-widget="chat"
+    <script src="../js/vendor/lenis-1.1.18.min.js" defer></script>
+    <script src="../js/background-video.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script fetchpriority="low" src="https://webchat.runnr.ai/chat/chat-widget.js" type="application/javascript" data-widget="chat"
         data-title="Chat met Resort Land & Zee" data-btn-title="Chat über die Website" data-primary-color="#0e2d56"
-        crossorigin="anonymous">
+        crossorigin="anonymous" async>
         </script>
     <!-- Resort Land & Zee - High Conversion Modal -->
     <div id="lz-modal-overlay" class="lz-modal-overlay" role="dialog" aria-labelledby="lz-modal-heading" aria-hidden="true" inert>
